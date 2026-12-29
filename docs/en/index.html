@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markaloud: mark up your screen and talk your AI through it</title>
+<meta name="description" content="Free app for Mac and Windows. Mark up a screenshot while you talk, and your AI gets the numbered image with what you said about each mark.">
+<meta property="og:title" content="Markaloud: mark up your screen and talk your AI through it">
+<meta property="og:description" content="Free app for Mac and Windows. Mark up a screenshot while you talk, and your AI gets the numbered image with what you said about each mark.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://markaloud.justicegg.com/en/">
+<meta property="og:image" content="https://markaloud.justicegg.com/compartir-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Example: a bakery website with three numbered marks. A circle on the button, an arrow from the opening hours to the title, and a scribble over the newsletter banner.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://markaloud.justicegg.com/en/">
+<meta name="theme-color" content="#e8edf5">
+<link rel="icon" href="../icono.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="es" href="../">
+<link rel="preload" href="../fuente/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../estilo.css">
+<script src="../demo.js" defer></script>
+<script src="../descarga.js" defer></script>
+</head>
+<body>
+<header class="cabecera">
+  <a class="marca" href="./"><img src="../icono.svg" alt="" width="44" height="44">Markaloud</a>
+  <a class="codigo" href="https://github.com/Bythron/markaloud/releases">Releases</a>
+  <a href="../" lang="es" hreflang="es">Español</a>
+</header>
+<main>
+  <section class="portada">
+    <h1>Circle it, say what to change</h1>
+    <div class="escena">
+      <div class="presenta">
+        <p>Markaloud captures your screen and pairs each mark with what you say while drawing it. Your AI gets a numbered image and your own words.</p>
+        <div class="descarga" data-otros="Available for Mac, with macOS 26 and Apple silicon, and for 64-bit Windows 10 or 11." data-windows-requisitos="Free. Beta, for 64-bit Windows 10 or 11.">
+          <a class="boton" href="https://github.com/Bythron/markaloud/releases/latest/download/Markaloud.dmg" data-windows="Download for Windows">Download for Mac</a>
+          <p class="requisitos">Free. Needs macOS 26 and Apple silicon. <a href="#instalar">How to open it the first time.</a></p>
+          <details>
+            <summary>Other operating systems</summary>
+            <ul>
+              <li><b>Mac</b> <a href="https://github.com/Bythron/markaloud/releases/latest/download/Markaloud.dmg">Download .dmg</a></li>
+              <li><b>Windows</b> <a href="https://github.com/Bythron/markaloud/releases/latest/download/Markaloud-setup.exe">Download .exe</a> (beta)</li>
+              <li><b>Linux</b> Not available yet</li>
+            </ul>
+          </details>
+        </div>
+      </div>
+      <div class="demo">
+        <svg viewBox="0 0 760 500" role="img" aria-label="Example: a bakery website with three numbered marks. A circle on the button, an arrow from the opening hours to the title, and a scribble over the newsletter banner.">
+          <defs><clipPath id="ventana"><rect width="760" height="470" rx="12"/></clipPath></defs>
+          <g clip-path="url(#ventana)">
+            <rect width="760" height="470" fill="#fff"/>
+            <rect width="760" height="30" fill="#33373f"/>
+            <circle cx="18" cy="15" r="5.5" fill="#ff5f57"/><circle cx="36" cy="15" r="5.5" fill="#febc2e"/><circle cx="54" cy="15" r="5.5" fill="#28c840"/>
+            <text x="72" y="20" font-size="13" font-weight="600" fill="#d5d9e0">Markaloud</text>
+            <g fill="#2c3a26">
+              <text x="36" y="80" font-size="27" font-weight="800">Lola’s Bakery</text>
+              <text x="724" y="79" font-size="15" text-anchor="end" word-spacing="9">Bread Cakes Orders</text>
+              <rect class="m-foto" x="36" y="104" width="330" fill="#e9b949"/>
+              <g class="m-pan">
+                <ellipse cx="201" cy="286" rx="128" ry="12" fill="#c99a30"/>
+                <path d="M78 258C78 184 138 146 201 146S324 184 324 258C324 282 300 286 201 286S78 282 78 258Z" fill="#8a4b22"/>
+                <path d="M92 244C98 190 146 160 201 160S304 190 310 244C270 226 132 226 92 244Z" fill="#b0652f"/>
+                <path d="M140 218Q150 184 176 168M184 220Q192 184 216 164M230 222Q236 190 258 176" fill="none" stroke="#f6dfb4" stroke-width="9" stroke-linecap="round"/>
+              </g>
+              <g class="m-datos">
+                <text x="400" y="138" font-size="27" font-weight="800">Sourdough loaf</text>
+                <text x="400" y="168" font-size="16">Rested for 24 hours. Collect in store.</text>
+                <text x="400" y="216" font-size="25" font-weight="700">€4.50</text>
+                <g class="m-boton"><rect x="400" y="244" width="92" height="30" rx="6" fill="#3f5b3a"/><text x="446" y="264" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Reserve</text></g>
+              </g>
+              <g class="m-aviso"><rect x="36" y="346" width="688" height="52" fill="#e6e2f5"/><text x="60" y="378" font-size="17" font-weight="600" fill="#4b4370">Join our newsletter and get 5% off</text></g>
+              <text class="m-horario" x="36" y="444" font-size="16" font-weight="600">Open 8 am to 2 pm</text>
+            </g>
+            <g class="trazo"><ellipse cx="446" cy="259" rx="80" ry="36" pathLength="1" class="linea blanca"/><ellipse cx="446" cy="259" rx="80" ry="36" pathLength="1" class="linea roja"/><g class="tras"><g class="chapa"><circle cx="526" cy="259" r="15" fill="#f52129" stroke="#fff" stroke-width="2"/><text x="526" y="265" text-anchor="middle" font-size="17" font-weight="800" fill="#fff">1</text></g></g></g>
+            <g class="trazo"><path d="M206 438C372 420 396 150 262 92" pathLength="1" class="linea blanca"/><path d="M206 438C372 420 396 150 262 92" pathLength="1" class="linea roja"/><g class="tras"><path d="M246 86L272 82L262 107Z" fill="#f52129" stroke="#fff" stroke-width="2" paint-order="stroke"/><g class="chapa"><circle cx="206" cy="438" r="15" fill="#f52129" stroke="#fff" stroke-width="2"/><text x="206" y="444" text-anchor="middle" font-size="17" font-weight="800" fill="#fff">2</text></g></g></g>
+            <g class="trazo"><path d="M424 386L470 354L486 392L530 352L548 392L592 352L610 392L654 352L672 390L708 356" pathLength="1" class="linea blanca"/><path d="M424 386L470 354L486 392L530 352L548 392L592 352L610 392L654 352L672 390L708 356" pathLength="1" class="linea roja"/><g class="tras"><g class="chapa"><circle cx="424" cy="386" r="15" fill="#f52129" stroke="#fff" stroke-width="2"/><text x="424" y="392" text-anchor="middle" font-size="17" font-weight="800" fill="#fff">3</text></g></g></g>
+            <rect x="1.5" y="31.5" width="757" height="437" rx="2" fill="none" stroke="#f52129" stroke-width="3"/>
+          </g>
+          <g>
+            <rect x="196" y="450" width="368" height="44" rx="13" fill="#5d626c"/>
+            <g fill="#b9bdc6"><circle cx="212" cy="465" r="1.8"/><circle cx="212" cy="472" r="1.8"/><circle cx="212" cy="479" r="1.8"/><circle cx="219" cy="465" r="1.8"/><circle cx="219" cy="472" r="1.8"/><circle cx="219" cy="479" r="1.8"/></g>
+            <g fill="#8b909b"><rect class="herramienta h1" x="231" y="456" width="34" height="32" rx="7"/><rect class="herramienta h2" x="271" y="456" width="34" height="32" rx="7"/><rect class="herramienta h3" x="311" y="456" width="34" height="32" rx="7"/></g>
+            <g fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="248" cy="472" r="7.5"/><path d="M280 480Q282 466 296 465M290 461L296.500 465L292 471"/>
+              <path d="M322 480L324 473L334 463L339 468L329 478Z"/><path d="M362 466H373Q380 466 380 472T373 478H366M366 461L361 466L366 471"/>
+            </g>
+            <circle cx="410" cy="472" r="5" fill="#ff4a44"/><text class="reloj" x="422" y="478" font-size="17" font-weight="600" fill="#fff">0:12</text>
+            <text class="listo" x="478" y="478" font-size="17" font-weight="700" fill="#6fe38a">✓ Listo</text>
+          </g>
+        </svg>
+        <div class="voz" aria-hidden="true"><span class="onda"><i></i><i></i><i></i><i></i></span><span class="frase" data-listo="Done. The image and the notes are saved." data-cambios="And this is how it would look with all three changes.">Done. The image and the notes are saved.</span></div>
+        <div class="mandos">
+          <button type="button" aria-pressed="true">Your marks</button>
+          <button type="button" aria-pressed="false">With the changes</button>
+          <button type="button" class="repetir" data-parar="Stop" data-repetir="Replay">Replay</button>
+        </div>
+      </div>
+      <div class="notas">
+        <h2>notas.md, what the AI reads</h2>
+        <ol>
+          <li data-n="1">You can barely see this button, make it bigger.</li>
+          <li data-n="2">Move the opening hours up here, next to the name.</li>
+          <li data-n="3">And get rid of this banner.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <div class="lapiz" aria-hidden="true"><svg viewBox="0 0 190 100" preserveAspectRatio="none" aria-hidden="true"><g><path d="M0 50L170 0H190V100H170Z" fill="#f0c993"/><path d="M0 50L56 33.500V66.500Z" fill="#f52129"/><path d="M191 0H170Q150 16 168 33Q142 50 168 67Q150 84 170 100H191Z" fill="#f52129"/><path d="M191 67H168Q150 84 170 100H191Z" fill="#c9141c"/></g></svg><p class="rojo">what you draw</p><span></span><p class="azul">what you say</p><svg viewBox="0 0 190 100" preserveAspectRatio="none" aria-hidden="true"><g transform="matrix(-1 0 0 1 190 0)"><path d="M0 50L170 0H190V100H170Z" fill="#f0c993"/><path d="M0 50L56 33.500V66.500Z" fill="#2347c5"/><path d="M191 0H170Q150 16 168 33Q142 50 168 67Q150 84 170 100H191Z" fill="#2347c5"/><path d="M191 67H168Q150 84 170 100H191Z" fill="#1a3598"/></g></svg></div>
+  <section class="dos">
+    <div class="dibujas"><h2>Mark it any way you like</h2><p>Circle, rectangle, straight or curved arrow, text or freehand pencil. Every mark gets a number, and a drawing made of several strokes counts as one.</p><p>You work on a capture in its own window: zoom in, move around and undo, with the rest of your computer still available.</p></div>
+    <div class="dices"><h2>Talk the way you talk</h2><p>Each sentence goes to the mark you were drawing when you said it. Anything that points at nothing is kept separately, as a general comment.</p><p>Nothing is summarised or rewritten: the AI reads your words. It understands English, Spanish and French.</p></div>
+  </section>
+
+  <section class="ia">
+    <h2>Your AI knows what “this” means</h2>
+    <div class="vias">
+      <div>
+        <h3>With Claude Code</h3>
+        <p>Connect it once. On Mac, with the app in Applications:</p>
+        <div class="orden"><code translate="no">claude mcp add --scope user markaloud -- "/Applications/Markaloud.app/Contents/Helpers/MarkaloudMCP"</code><button type="button" data-hecho="Copied" data-a-mano="⌘C">Copy</button></div>
+        <p>On Windows, from PowerShell:</p>
+        <div class="orden"><code translate="no">claude mcp add --scope user markaloud -- "$env:LOCALAPPDATA\Markaloud\markaloud-mcp.exe"</code><button type="button" data-hecho="Copied" data-a-mano="⌘C">Copy</button></div>
+        <p>From then on, just ask: “look at my latest capture and make the changes”.</p>
+      </div>
+      <div><h3>With another AI that reads your files</h3><p>Press Done and the request, with the folder path, is copied for you. Paste it in the chat.</p><p>If it can’t read your computer, drag in the two files from the folder: the image and the notes.</p></div>
+    </div>
+  </section>
+
+  <section class="privado">
+    <h2>Your voice stays on your computer</h2>
+    <div><p>Transcription happens on your own machine. When you finish, the audio is deleted, leaving just the images and a text file in a folder of yours.</p><p>No accounts, no servers of ours. If you record the screen, the video is deleted when you send it. The AI gets the image and the notes when you hand them over or ask it to look, and its provider’s terms apply from there.</p></div>
+  </section>
+
+  <section class="instalar" id="instalar">
+    <div><h2>Up and running in two minutes</h2><p>On Windows, open the .exe. If a warning appears because the app isn’t signed, click “More info” and “Run anyway”. The first time, it downloads the voice model (574 MB). <kbd>Ctrl+Shift+1</kbd> takes a capture. On Mac:</p></div>
+    <ol><li><p>Download the .dmg, open it and drag the app to Applications.</p></li><li><p>Open it. macOS will block it because it isn’t registered with Apple. Click “Done”, go to System Settings, Privacy &amp; Security, scroll to the bottom and click “Open Anyway”. You only do this once.</p>
+      <div class="avisos" role="img" aria-label="Two macOS messages. In the first, Markaloud not opened, the Done button is circled, not Move to Trash. In the second, in System Settings, Open Anyway is circled.">
+        <div><b>Markaloud.app Not Opened</b><p>Apple could not verify Markaloud.app is free of malware.</p><span class="falso">Move to Trash</span><span class="falso rodeado">Done</span></div>
+        <div><b>Privacy &amp; Security</b><p>Markaloud was blocked to protect your Mac.</p><span class="falso rodeado">Open Anyway</span></div>
+      </div></li><li><p>Allow the microphone and screen recording, then open it again.</p></li><li><p>Press <kbd>⌃⌥1</kbd> to capture the whole screen or <kbd>⌃⌥2</kbd> to pick an area. Start talking when the dot turns red.</p></li></ol>
+  </section>
+</main>
+<footer class="pie">
+  <p>Markaloud, by Bythron. Free.</p>
+  <a href="https://github.com/Bythron/markaloud/releases">Releases</a>
+  <a href="https://github.com/Bythron/markaloud/issues">Report a problem</a>
+</footer>
+</body>
+</html>
